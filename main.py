@@ -631,6 +631,3 @@ fig.legend(handles, labels, loc="lower center", ncol=2, frameon=False)
 plt.tight_layout(rect=(0, 0.05, 1, 1))
 plt.savefig("ALL_vs_TOP_metrics_grid.png", dpi=300, bbox_inches="tight")
 plt.close()
-
-# kod u kom sam balansiranje radio na pravilan nacin, radio sam feature eng, nisam brisao redove za bmi, bllood pressure u kojima ima nanova (PROVERI JEL SI PROMENIO OVO)
-# glavni su mi ovaj kod (kada radim pravilno balansiranje) i main2.py (kada radim nepravilno balsniranje)
