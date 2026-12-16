@@ -33,8 +33,6 @@ The main objective was to investigate different data preprocessing techniques, f
 ## Repository Structure
 
 - `main.py` – Main project implementation.
-- `data/` – Dataset information.
-- `images/` – Selected visualizations.
 - `docs/` – Bachelor's thesis documentation.
 
 ## Academic Work
