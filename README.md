@@ -1,6 +1,6 @@
 # Diabetes Prediction Using Machine Learning
 
-## Overview
+## Overview 
 
 This project explores the application of machine learning algorithms for predicting diabetes using the Pima Indians Diabetes Dataset.
 
